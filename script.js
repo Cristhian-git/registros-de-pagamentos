@@ -1,4 +1,4 @@
-alert ('bem vindo');
+alert ('BEM VINDO');
 
 document.addEventListener("DOMContentLoaded", () => {
   const form = document.getElementById("formPagamento");
